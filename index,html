@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Raghad Hurhur | Portfolio</title>
+
+  <!-- ====== CSS ====== -->
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      background: #f5f7fa;
+      color: #333;
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px;
+      background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+      color: white;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    .highlight {
+      color: #ffef96;
+    }
+
+    .subtitle {
+      font-size: 1.2rem;
+      margin-top: 10px;
+    }
+
+    section {
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 20px;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #4facfe;
+      text-align: center;
+    }
+
+    p {
+      line-height: 1.6;
+      text-align: center;
+    }
+
+    .skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      list-style: none;
+      padding: 0;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .skills-list li {
+      background: #4facfe;
+      color: white;
+      padding: 8px 16px;
+      border-radius: 20px;
+      font-weight: 500;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 20px;
+      background: #4facfe;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background: #00c3fe;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #4facfe;
+      color: white;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ====== HEADER ====== -->
+  <header>
+    <h1>Hello, I'm <span class="highlight">Raghad Hurhur</span> 👋</h1>
+    <p class="subtitle">A 12-year-old budding developer</p>
+  </header>
+
+  <!-- ====== ABOUT ====== -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      My name is Raghad Hurhur. I am 12 years old and I love creating
+      websites and small applications. I enjoy learning new things and
+      improving my coding skills every day.
+    </p>
+  </section>
+
+  <!-- ====== SKILLS ====== -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul class="skills-list">
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+      <li>Python</li>
+    </ul>
+  </section>
+
+  <!-- ====== CONTACT ====== -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>
+      You can reach me on my GitHub profile or add your own contact info here.
+    </p>
+    <a class="btn" href="https://github.com/USERNAME" target="_blank">
+      My GitHub
+    </a>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer>
+    <p>© 2025 Raghad Hurhur</p>
+  </footer>
+
+  <!-- ====== JavaScript (Optional) ====== -->
+  <script>
+    console.log("Welcome to Raghad's portfolio!");
+  </script>
+
+</body>
+</html>
